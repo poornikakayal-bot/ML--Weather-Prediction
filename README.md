@@ -3,6 +3,7 @@
 To write a program to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data using Random Forest Algorithm.
 
 ## Problem Statement and Dataset
+Environmental sensor data contains important information such as humidity, pressure, wind speed, temperature, and pollution levels. The objective of this experiment is to develop a Random Forest Regression model that uses environmental sensor data to predict daily temperature, PM2.5 pollution level, and energy consumption accurately.
 ## Equipments Required:
 1. Hardware – PCs
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
