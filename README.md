@@ -139,6 +139,7 @@ for target in targets:
 <img width="1917" height="861" alt="Screenshot 2026-11-28 210251" src="https://github.com/user-attachments/assets/94fcd9f7-aec8-418b-9dbc-79b68a3ef147" />
 <img width="1916" height="702" alt="Screenshot 2026-11-28 210311" src="https://github.com/user-attachments/assets/dc2815ad-5c8a-452e-8ff5-0bc7cbe06686" />
 <img width="1917" height="852" alt="Screenshot 2026-11-28 210331" src="https://github.com/user-attachments/assets/1e4fbd20-5e55-4fab-b9bf-16a6786fc465" />
+<img width="1795" height="881" alt="Screenshot 2026-11-28 210837" src="https://github.com/user-attachments/assets/6f79e482-5554-420a-a3e7-cf826f62d035" />
 
 ## Result:
 Thus,the program to predict daily temperature , PM2.5 pollution level and Energy based on environmental sensor data using Random Forest Algorithm is verified
